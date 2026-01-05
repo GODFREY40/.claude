@@ -1,0 +1,373 @@
+2026-01-05T01:54:15.384Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat 'C:\Users\godfr\.claude.json'
+2026-01-05T01:54:15.390Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055390
+2026-01-05T01:54:15.391Z [DEBUG] Setting permissions for new file: 600
+2026-01-05T01:54:15.400Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (9.1ms)
+2026-01-05T01:54:15.400Z [DEBUG] Temp file written successfully, size: 82 bytes
+2026-01-05T01:54:15.400Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055390 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.401Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.429Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.5ms)
+2026-01-05T01:54:15.513Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055513
+2026-01-05T01:54:15.514Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.518Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-01-05T01:54:15.518Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.518Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055513 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.519Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.626Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-01-05T01:54:15.660Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2026-01-05T01:54:15.669Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055669
+2026-01-05T01:54:15.669Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.673Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-01-05T01:54:15.673Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.678Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055669 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.683Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.699Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (15.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (5.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055712
+2026-01-05T01:54:15.712Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.715Z [DEBUG] Temp file written successfully, size: 202 bytes
+2026-01-05T01:54:15.716Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.716Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055712 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.717Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.744Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.0ms)
+2026-01-05T01:54:15.789Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-01-05T01:54:15.836Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\godfr\.claude\skills, project=[]
+2026-01-05T01:54:15.837Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2026-01-05T01:54:15.973Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-01-05T01:54:16.111Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-01-05T01:54:16.112Z [DEBUG] Looking for shell config file: C:\Users\godfr\.bashrc
+2026-01-05T01:54:16.112Z [DEBUG] Shell config file not found: C:\Users\godfr\.bashrc, creating snapshot with Claude Code defaults only
+2026-01-05T01:54:16.112Z [DEBUG] Snapshots directory: C:\Users\godfr\.claude\shell-snapshots
+2026-01-05T01:54:16.251Z [DEBUG] Creating snapshot at: C:\Users\godfr\.claude\shell-snapshots\snapshot-bash-1767578056112-xwmjeo.sh
+2026-01-05T01:54:16.251Z [DEBUG] Shell binary exists: true
+2026-01-05T01:54:16.251Z [DEBUG] Execution timeout: 10000ms
+2026-01-05T01:54:16.405Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405
+2026-01-05T01:54:16.408Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-01-05T01:54:16.408Z [DEBUG] Renaming C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405 to C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json
+2026-01-05T01:54:16.409Z [DEBUG] File C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json written atomically
+2026-01-05T01:54:16.502Z [DEBUG] Total LSP servers loaded: 0
+2026-01-05T01:54:16.506Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-01-05T01:54:16.506Z [DEBUG] Total plugin skills loaded: 0
+2026-01-05T01:54:16.516Z [DEBUG] Total plugin commands loaded: 0
+2026-01-05T01:54:16.527Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-01-05T01:54:16.657Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-01-05T01:54:16.657Z [DEBUG] LSP manager initialized with 0 servers
+2026-01-05T01:54:16.657Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2026-01-05T01:54:16.777Z [DEBUG] LSP server manager initialized successfully
+2026-01-05T01:54:16.778Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-01-05T01:54:16.812Z [DEBUG] Attempting to auto-install official marketplace
+2026-01-05T01:54:16.821Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (7.8ms)
+2026-01-05T01:54:16.968Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-01-05T01:54:17.584Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (10.5ms)
+2026-01-05T01:54:17.584Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057584
+2026-01-05T01:54:17.584Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.587Z [DEBUG] Temp file written successfully, size: 265 bytes
+2026-01-05T01:54:17.587Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.587Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057584 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.589Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.616Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (21.8ms)
+2026-01-05T01:54:17.618Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057618
+2026-01-05T01:54:17.618Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.623Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.1ms)
+2026-01-05T01:54:17.623Z [DEBUG] Temp file written successfully, size: 309 bytes
+2026-01-05T01:54:17.624Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.624Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057618 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.625Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.653Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (10.7ms)
+2026-01-05T01:54:17.666Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (8.0ms)
+2026-01-05T01:54:17.666Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057666
+2026-01-05T01:54:17.667Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.669Z [DEBUG] Temp file written successfully, size: 339 bytes
+2026-01-05T01:54:17.670Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.670Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057666 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.671Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.702Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (16.4ms)
+2026-01-05T01:54:17.707Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057707
+2026-01-05T01:54:17.707Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.710Z [DEBUG] Temp file written successfully, size: 364 bytes
+2026-01-05T01:54:17.710Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.710Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057707 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.712Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.045Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578058045
+2026-01-05T01:54:18.045Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:18.051Z [DEBUG] Temp file written successfully, size: 52012 bytes
+2026-01-05T01:54:18.052Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:18.052Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578058045 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:18.053Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.365Z [DEBUG] Git remote URL: https://github.com/GODFREY40/BACKEND-COURSE.git
+2026-01-05T01:54:15.384Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat 'C:\Users\godfr\.claude.json'
+2026-01-05T01:54:15.390Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055390
+2026-01-05T01:54:15.391Z [DEBUG] Setting permissions for new file: 600
+2026-01-05T01:54:15.400Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (9.1ms)
+2026-01-05T01:54:15.400Z [DEBUG] Temp file written successfully, size: 82 bytes
+2026-01-05T01:54:15.400Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055390 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.401Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.429Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.5ms)
+2026-01-05T01:54:15.513Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055513
+2026-01-05T01:54:15.514Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.518Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-01-05T01:54:15.518Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.518Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055513 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.519Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.626Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-01-05T01:54:15.660Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2026-01-05T01:54:15.669Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055669
+2026-01-05T01:54:15.669Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.673Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-01-05T01:54:15.673Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.678Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055669 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.683Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.699Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (15.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (5.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055712
+2026-01-05T01:54:15.712Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.715Z [DEBUG] Temp file written successfully, size: 202 bytes
+2026-01-05T01:54:15.716Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.716Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055712 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.717Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.744Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.0ms)
+2026-01-05T01:54:15.789Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-01-05T01:54:15.836Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\godfr\.claude\skills, project=[]
+2026-01-05T01:54:15.837Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2026-01-05T01:54:15.973Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-01-05T01:54:16.111Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-01-05T01:54:16.112Z [DEBUG] Looking for shell config file: C:\Users\godfr\.bashrc
+2026-01-05T01:54:16.112Z [DEBUG] Shell config file not found: C:\Users\godfr\.bashrc, creating snapshot with Claude Code defaults only
+2026-01-05T01:54:16.112Z [DEBUG] Snapshots directory: C:\Users\godfr\.claude\shell-snapshots
+2026-01-05T01:54:16.251Z [DEBUG] Creating snapshot at: C:\Users\godfr\.claude\shell-snapshots\snapshot-bash-1767578056112-xwmjeo.sh
+2026-01-05T01:54:16.251Z [DEBUG] Shell binary exists: true
+2026-01-05T01:54:16.251Z [DEBUG] Execution timeout: 10000ms
+2026-01-05T01:54:16.405Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405
+2026-01-05T01:54:16.408Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-01-05T01:54:16.408Z [DEBUG] Renaming C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405 to C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json
+2026-01-05T01:54:16.409Z [DEBUG] File C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json written atomically
+2026-01-05T01:54:16.502Z [DEBUG] Total LSP servers loaded: 0
+2026-01-05T01:54:16.506Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-01-05T01:54:16.506Z [DEBUG] Total plugin skills loaded: 0
+2026-01-05T01:54:16.516Z [DEBUG] Total plugin commands loaded: 0
+2026-01-05T01:54:16.527Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-01-05T01:54:16.657Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-01-05T01:54:16.657Z [DEBUG] LSP manager initialized with 0 servers
+2026-01-05T01:54:16.657Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2026-01-05T01:54:16.777Z [DEBUG] LSP server manager initialized successfully
+2026-01-05T01:54:16.778Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-01-05T01:54:16.812Z [DEBUG] Attempting to auto-install official marketplace
+2026-01-05T01:54:16.821Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (7.8ms)
+2026-01-05T01:54:16.968Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-01-05T01:54:17.584Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (10.5ms)
+2026-01-05T01:54:17.584Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057584
+2026-01-05T01:54:17.584Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.587Z [DEBUG] Temp file written successfully, size: 265 bytes
+2026-01-05T01:54:17.587Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.587Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057584 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.589Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.616Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (21.8ms)
+2026-01-05T01:54:17.618Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057618
+2026-01-05T01:54:17.618Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.623Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.1ms)
+2026-01-05T01:54:17.623Z [DEBUG] Temp file written successfully, size: 309 bytes
+2026-01-05T01:54:17.624Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.624Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057618 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.625Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.653Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (10.7ms)
+2026-01-05T01:54:17.666Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (8.0ms)
+2026-01-05T01:54:17.666Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057666
+2026-01-05T01:54:17.667Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.669Z [DEBUG] Temp file written successfully, size: 339 bytes
+2026-01-05T01:54:17.670Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.670Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057666 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.671Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.702Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (16.4ms)
+2026-01-05T01:54:17.707Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057707
+2026-01-05T01:54:17.707Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.710Z [DEBUG] Temp file written successfully, size: 364 bytes
+2026-01-05T01:54:17.710Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.710Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057707 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.712Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.045Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578058045
+2026-01-05T01:54:18.045Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:18.051Z [DEBUG] Temp file written successfully, size: 52012 bytes
+2026-01-05T01:54:18.052Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:18.052Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578058045 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:18.053Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.365Z [DEBUG] Git remote URL: https://github.com/GODFREY40/BACKEND-COURSE.git
+2026-01-05T01:54:18.374Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (8.0ms)
+2026-01-05T01:54:15.384Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat 'C:\Users\godfr\.claude.json'
+2026-01-05T01:54:15.390Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055390
+2026-01-05T01:54:15.391Z [DEBUG] Setting permissions for new file: 600
+2026-01-05T01:54:15.400Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (9.1ms)
+2026-01-05T01:54:15.400Z [DEBUG] Temp file written successfully, size: 82 bytes
+2026-01-05T01:54:15.400Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055390 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.401Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.429Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.5ms)
+2026-01-05T01:54:15.513Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055513
+2026-01-05T01:54:15.514Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.518Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-01-05T01:54:15.518Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.518Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055513 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.519Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.626Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-01-05T01:54:15.660Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-01-05T01:54:15.661Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2026-01-05T01:54:15.661Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2026-01-05T01:54:15.669Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055669
+2026-01-05T01:54:15.669Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.673Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-01-05T01:54:15.673Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.678Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055669 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.683Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.699Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (15.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (5.1ms)
+2026-01-05T01:54:15.712Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578055712
+2026-01-05T01:54:15.712Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:15.715Z [DEBUG] Temp file written successfully, size: 202 bytes
+2026-01-05T01:54:15.716Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:15.716Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578055712 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:15.717Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:15.744Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (26.0ms)
+2026-01-05T01:54:15.789Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-01-05T01:54:15.836Z [DEBUG] Loading skills from directories: managed=C:\ProgramData\ClaudeCode\.claude\skills, user=C:\Users\godfr\.claude\skills, project=[]
+2026-01-05T01:54:15.837Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2026-01-05T01:54:15.973Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-01-05T01:54:16.111Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-01-05T01:54:16.112Z [DEBUG] Looking for shell config file: C:\Users\godfr\.bashrc
+2026-01-05T01:54:16.112Z [DEBUG] Shell config file not found: C:\Users\godfr\.bashrc, creating snapshot with Claude Code defaults only
+2026-01-05T01:54:16.112Z [DEBUG] Snapshots directory: C:\Users\godfr\.claude\shell-snapshots
+2026-01-05T01:54:16.251Z [DEBUG] Creating snapshot at: C:\Users\godfr\.claude\shell-snapshots\snapshot-bash-1767578056112-xwmjeo.sh
+2026-01-05T01:54:16.251Z [DEBUG] Shell binary exists: true
+2026-01-05T01:54:16.251Z [DEBUG] Execution timeout: 10000ms
+2026-01-05T01:54:16.405Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405
+2026-01-05T01:54:16.408Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-01-05T01:54:16.408Z [DEBUG] Renaming C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json.tmp.28876.1767578056405 to C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json
+2026-01-05T01:54:16.409Z [DEBUG] File C:\Users\godfr\.claude\todos\77391276-1ad6-4ef9-8e8e-1fd31b82c4d0-agent-77391276-1ad6-4ef9-8e8e-1fd31b82c4d0.json written atomically
+2026-01-05T01:54:16.502Z [DEBUG] Total LSP servers loaded: 0
+2026-01-05T01:54:16.506Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-01-05T01:54:16.506Z [DEBUG] Total plugin skills loaded: 0
+2026-01-05T01:54:16.516Z [DEBUG] Total plugin commands loaded: 0
+2026-01-05T01:54:16.527Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-01-05T01:54:16.657Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-01-05T01:54:16.657Z [DEBUG] LSP manager initialized with 0 servers
+2026-01-05T01:54:16.657Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2026-01-05T01:54:16.777Z [DEBUG] LSP server manager initialized successfully
+2026-01-05T01:54:16.778Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-01-05T01:54:16.812Z [DEBUG] Attempting to auto-install official marketplace
+2026-01-05T01:54:16.821Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (7.8ms)
+2026-01-05T01:54:16.968Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-01-05T01:54:17.584Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (10.5ms)
+2026-01-05T01:54:17.584Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057584
+2026-01-05T01:54:17.584Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.587Z [DEBUG] Temp file written successfully, size: 265 bytes
+2026-01-05T01:54:17.587Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.587Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057584 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.589Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.616Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (21.8ms)
+2026-01-05T01:54:17.618Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057618
+2026-01-05T01:54:17.618Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.623Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (5.1ms)
+2026-01-05T01:54:17.623Z [DEBUG] Temp file written successfully, size: 309 bytes
+2026-01-05T01:54:17.624Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.624Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057618 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.625Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.653Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (10.7ms)
+2026-01-05T01:54:17.666Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (8.0ms)
+2026-01-05T01:54:17.666Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057666
+2026-01-05T01:54:17.667Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.669Z [DEBUG] Temp file written successfully, size: 339 bytes
+2026-01-05T01:54:17.670Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.670Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057666 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.671Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:17.702Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (16.4ms)
+2026-01-05T01:54:17.707Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578057707
+2026-01-05T01:54:17.707Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:17.710Z [DEBUG] Temp file written successfully, size: 364 bytes
+2026-01-05T01:54:17.710Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:17.710Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578057707 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:17.712Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.045Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578058045
+2026-01-05T01:54:18.045Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:18.051Z [DEBUG] Temp file written successfully, size: 52012 bytes
+2026-01-05T01:54:18.052Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:18.052Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578058045 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:18.053Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.365Z [DEBUG] Git remote URL: https://github.com/GODFREY40/BACKEND-COURSE.git
+2026-01-05T01:54:18.374Z [DEBUG] [SLOW OPERATION DETECTED] fs.appendFileSync (8.0ms)
+2026-01-05T01:54:18.392Z [DEBUG] [SLOW OPERATION DETECTED] fs.symlinkSync (17.1ms)
+2026-01-05T01:54:18.398Z [DEBUG] Parsed repository: GODFREY40/BACKEND-COURSE from https://github.com/GODFREY40/BACKEND-COURSE.git
+2026-01-05T01:54:18.398Z [DEBUG] Parsed repository: GODFREY40/BACKEND-COURSE from URL: https://github.com/GODFREY40/BACKEND-COURSE.git
+2026-01-05T01:54:18.440Z [DEBUG] [SLOW OPERATION DETECTED] fs.existsSync (10.6ms)
+2026-01-05T01:54:18.440Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578058440
+2026-01-05T01:54:18.440Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:18.451Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (11.3ms)
+2026-01-05T01:54:18.452Z [DEBUG] Temp file written successfully, size: 52139 bytes
+2026-01-05T01:54:18.452Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:18.452Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578058440 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:18.453Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:18.454Z [DEBUG] Added C:\Users\godfr\BACKEND COURSE\.vscode\SEXSTAR to tracked paths for repo godfrey40/backend-course
+2026-01-05T01:54:18.496Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (22.0ms)
+2026-01-05T01:54:18.506Z [INFO] SSH not configured for GitHub, using HTTPS for anthropics/claude-plugins-official
+2026-01-05T01:54:18.628Z [DEBUG] Install: Starting installation process (force=false, target=undefined)
+2026-01-05T01:54:18.628Z [DEBUG] Install: Calling installLatest(force=true, target=undefined, forceReinstall=false)
+2026-01-05T01:54:19.003Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (20.2ms)
+2026-01-05T01:54:19.014Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (8.1ms)
+2026-01-05T01:54:19.017Z [DEBUG] Checking for native installer update to version 2.0.76
+2026-01-05T01:54:19.125Z [DEBUG] Downloading native installer version 2.0.76
+2026-01-05T01:54:19.214Z [DEBUG] [SLOW OPERATION DETECTED] fs.mkdirSync (8.6ms)
+2026-01-05T01:54:19.314Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (10.8ms)
+2026-01-05T01:54:19.314Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578059314
+2026-01-05T01:54:19.314Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:19.327Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (12.5ms)
+2026-01-05T01:54:19.327Z [DEBUG] Temp file written successfully, size: 52221 bytes
+2026-01-05T01:54:19.327Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:19.327Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578059314 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:19.328Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:19.451Z [DEBUG] rg error (signal=undefined, code=ABORT_ERR, stderr: ), 0 results
+2026-01-05T01:54:19.451Z [ERROR] AbortError: AbortError: The operation was aborted.
+    at unknown
+    at abortChildProcess (node:child_process:947:42)
+    at onAbortListener2 (node:child_process:35:24)
+    at abort (unknown)
+    at <anonymous> (B:/~BUN/root/claude.exe:4630:12666)
+2026-01-05T01:54:20.641Z [DEBUG] Shell snapshot created successfully (307 bytes)
+2026-01-05T01:54:21.202Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\godfr\.claude\downloads\claude-2.0.67-win32-x64.exe)
+2026-01-05T01:54:21.212Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (8.6ms)
+2026-01-05T01:54:21.637Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (52.0ms)
+2026-01-05T01:54:24.926Z [DEBUG] [SLOW OPERATION DETECTED] fs.renameSync (3268.5ms)
+2026-01-05T01:54:24.967Z [DEBUG] [SLOW OPERATION DETECTED] fs.writeFileSync (39.2ms)
+2026-01-05T01:54:24.967Z [DEBUG] Added marketplace source: claude-plugins-official
+2026-01-05T01:54:24.967Z [DEBUG] Successfully auto-installed official marketplace
+2026-01-05T01:54:24.983Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (7.0ms)
+2026-01-05T01:54:24.983Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578064983
+2026-01-05T01:54:24.983Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:54:24.986Z [DEBUG] Temp file written successfully, size: 52316 bytes
+2026-01-05T01:54:24.986Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:54:24.986Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578064983 to C:\Users\godfr\.claude.json
+2026-01-05T01:54:24.989Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:54:25.020Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (25.0ms)
+2026-01-05T01:54:53.287Z [DEBUG] CDN dark read succeeded for 2.0.76
+2026-01-05T01:55:04.609Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (228.4ms)
+2026-01-05T01:55:04.668Z [DEBUG] [SLOW OPERATION DETECTED] fs.rmSync (54.9ms)
+2026-01-05T01:55:04.862Z [DEBUG] [SLOW OPERATION DETECTED] fs.copyFileSync (192.3ms)
+2026-01-05T01:55:04.915Z [DEBUG] Successfully updated to version 2.0.76
+2026-01-05T01:55:04.924Z [DEBUG] Writing to temp file: C:\Users\godfr\.claude.json.tmp.28876.1767578104924
+2026-01-05T01:55:04.924Z [DEBUG] Preserving file permissions: 100666
+2026-01-05T01:55:04.928Z [DEBUG] Temp file written successfully, size: 52410 bytes
+2026-01-05T01:55:04.928Z [DEBUG] Applied original permissions to temp file
+2026-01-05T01:55:04.928Z [DEBUG] Renaming C:\Users\godfr\.claude.json.tmp.28876.1767578104924 to C:\Users\godfr\.claude.json
+2026-01-05T01:55:04.930Z [DEBUG] File C:\Users\godfr\.claude.json written atomically
+2026-01-05T01:55:04.934Z [DEBUG] Native installer: Set installMethod to "native" and disabled legacy auto-updater for protection
+2026-01-05T01:55:04.934Z [DEBUG] Install: installLatest returned version=2.0.76, wasUpdated=true, lockFailed=false
+2026-01-05T01:55:04.960Z [DEBUG] [SLOW OPERATION DETECTED] fs.readFileSync (19.3ms)
+2026-01-05T01:55:04.963Z [DEBUG] Install: Setup launcher completed with 1 messages
+2026-01-05T01:55:04.963Z [DEBUG] Install: Setup message: Native installation exists but C:\Users\godfr\.local\bin is not in your PATH. Add it by opening: System Properties → Environment Variables → Edit User PATH → New → Add the path above. Then restart your terminal.
+2026-01-05T01:55:04.963Z [DEBUG] Install: Cleaning up npm installations after successful install
+2026-01-05T01:55:08.950Z [DEBUG] Removed global npm installation of @anthropic-ai/claude-code
+2026-01-05T01:55:08.950Z [DEBUG] Cleaned up 1 npm installation(s)
